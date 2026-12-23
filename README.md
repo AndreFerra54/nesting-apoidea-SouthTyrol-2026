@@ -1,5 +1,16 @@
 # Bee Nesting – Soil Characteristics and Nest Distribution
 
+**Associated publication:**
+
+Title: To be added
+
+Authors: To be added
+
+Journal: To be added
+
+Year: To be added
+
+DOI: To be added
 
 ## Workflow
 
