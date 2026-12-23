@@ -1,4 +1,4 @@
-# Bee Nesting – Soil Characteristics and Nest Distribution
+# Apoidea Nesting – Soil Characteristics and Nest Distribution
 
 **Associated publication:**
 
