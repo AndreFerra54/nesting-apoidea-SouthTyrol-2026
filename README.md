@@ -58,7 +58,7 @@ Missing packages are automatically installed when the script is run.
 
 ## Contact
 
-[Your name / email]
+Andrea Ferrari: a.ferrari.research@gmail.com
 
 ## Citation
 
